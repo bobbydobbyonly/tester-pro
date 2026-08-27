@@ -1,0 +1,6 @@
+{
+  "name": "TradingView Pro Markets Terminal",
+  "description": "Professional financial markets terminal featuring real-time scrolling ticker tape, high-DPI interactive candlestick charts with technical indicators and drawing tools, Level 2 order book, simulated paper trading with live PnL, S&P 500 treemap heatmap, and macroeconomic calendar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
